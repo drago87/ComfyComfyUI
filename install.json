@@ -1,0 +1,23 @@
+{
+  "run": [
+    {
+      "method": "shell.run",
+      "params": {
+        "message": [
+          "git clone https://github.com/ilia-zykov/ComfyComfyUI app"
+        ]
+      }
+    },
+    {
+      "method": "shell.run",
+      "params": {
+        "path": "app",
+        "chain": true,
+        "input": null,
+        "message": [
+          "npm install"
+        ]
+      }
+    }
+  ]
+}
